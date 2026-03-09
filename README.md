@@ -7,11 +7,14 @@
 </p>
 
 <p align="center">
+  <b>English</b> | <a href="README_zh.md">中文</a>
+</p>
+
+<p align="center">
   <a href="#quick-start">Quick Start</a> &bull;
   <a href="#supported-events">Events</a> &bull;
   <a href="#notification-sinks">Sinks</a> &bull;
-  <a href="#configuration">Config</a> &bull;
-  <a href="#中文说明">中文</a>
+  <a href="#configuration">Config</a>
 </p>
 
 ---
@@ -44,7 +47,7 @@ One glance. You know exactly what happened, where, and you can `claude --resume`
 ## Quick Start
 
 ```bash
-git clone https://github.com/YourUser/claude-code-notify.git
+git clone https://github.com/shiqkuangsan/claude-code-notify.git
 cd claude-code-notify
 ./install.sh
 ```
@@ -232,21 +235,6 @@ claude-code-notify/
 ├── install.sh              # Idempotent installer
 └── README.md
 ```
-
----
-
-## 中文说明
-
-`cc-notify` 是 Claude Code 的推送通知工具。当你通过 tmux、远程服务器或 AI 编排器运行 Claude Code 时，它会在关键事件发生时推送通知到你的手机或桌面。
-
-**解决的痛点：** 不再需要轮询或反复切换终端查看 CC 状态。任务完成、权限等待、工具失败——一条通知全知道。
-
-**核心特性：**
-- 6 种事件类型，权限请求自动标记为高优先级
-- 6 种通知渠道：Telegram / Webhook（Slack、Discord、飞书）/ ntfy / OpenClaw / 本地日志
-- 每条通知带 `session_id`，可直接 `claude --resume` 继续
-- 隐私脱敏，主目录路径自动替换为 `~`
-- 纯 Python 3 标准库，macOS / Linux 即装即用
 
 ## License
 
