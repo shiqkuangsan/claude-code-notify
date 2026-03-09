@@ -1,0 +1,40 @@
+{
+  "enabled": true,
+  "sinks": {
+    "telegram": {
+      "enabled": false,
+      "bot_token": "YOUR_BOT_TOKEN",
+      "chat_id": "YOUR_CHAT_ID"
+    },
+    "openclaw": {
+      "enabled": false,
+      "channel": "telegram",
+      "account_id": "dev",
+      "target": "YOUR_TG_USER_OR_GROUP_ID"
+    },
+    "webhook": {
+      "enabled": false,
+      "url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL",
+      "method": "POST"
+    },
+    "ntfy": {
+      "enabled": false,
+      "topic": "cc-notify",
+      "server": "https://ntfy.sh"
+    },
+    "log": {
+      "enabled": true,
+      "path": "~/.local/share/cc-notify/events.log"
+    },
+    "json_file": {
+      "enabled": false,
+      "path": "~/.local/share/cc-notify/latest.json"
+    }
+  },
+  "redact": {
+    "home_dir": true,
+    "truncate_tool_input": 200,
+    "truncate_reply": 500
+  },
+  "dedupe_window_seconds": 30
+}
